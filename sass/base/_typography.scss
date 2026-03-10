@@ -1,0 +1,6 @@
+@use '../abstracts/abstracts' as a;
+
+h1 { font-size: a.$font-size-2xl; font-weight: a.$font-weight-bold; color: a.$color-secondary; }
+h2 { font-size: a.$font-size-xl; font-weight: a.$font-weight-regular; }
+h3 { font-size: a.$font-size-lg; font-weight: a.$font-weight-regular; color: a.$color-text; }
+

@@ -1,0 +1,29 @@
+// Breakpoints
+$bp-mobile: 480px;
+$bp-tablet: 768px;
+$bp-desktop: 1024px;
+$bp-wide: 1280px;
+
+// Typography
+$font-primary: 'Poppins', sans-serif;
+$font-size-base: 18px;
+$font-size-sm: 14px;
+$font-size-lg: 24px;
+$font-size-2xl: 64px;
+$font-size-xl: 33px;
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+$font-weight-bold: 800;
+
+// Colors
+$color-primary: #A9D6CB;
+$color-secondary: #264065;
+$color-text: #909090;
+$color-white: #ffffff;
+$color-black: #000000;
+$color-bg: #faf8f5;
+
+// Gradients
+$gradient-primary: linear-gradient(135deg, #A9D6CB, #7bbfb3);
+$gradient-secondary: linear-gradient(135deg, #264065, #3a5f8a);
+$gradient-hero: linear-gradient(180deg, rgba(#A9D6CB, 0.3), rgba(#264065, 0.6));

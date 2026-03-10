@@ -1,0 +1,49 @@
+@use '../abstracts/abstracts' as a;
+
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn--primary {
+    background-color: a.$color-secondary;
+    color: a.$color-white;
+    border-radius: 50px;
+    padding: 16px 40px;
+
+    &:hover {
+        background-color: a.$color-white;
+        color: a.$color-secondary;
+    }
+}
+
+.btn--link {
+    color: a.$color-secondary;
+    background: none;
+    text-decoration: underline;
+
+    &:hover {
+        color: a.$color-white;
+        text-decoration: underline;
+    }
+}
+
+.btn--play {
+    display: flex;
+    gap: 16px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    &:hover {
+        opacity: 0.8;
+        transform: scale(1.05);
+    }
+}

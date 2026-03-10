@@ -1,0 +1,14 @@
+@use '../abstracts/abstracts' as a;
+
+
+.header {
+    width: 100%;
+
+    .container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-top: 33px;
+        padding-bottom: 80px;
+    }
+}

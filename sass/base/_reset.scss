@@ -1,0 +1,26 @@
+@use '../abstracts/abstracts' as a;
+
+*,
+*::before,
+*::after {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: a.$font-primary;
+  color: a.$color-black;
+}
+
+ul{
+  list-style: none;
+}
+
+a{
+  text-decoration: none;
+}
+
+button{
+  border: none;
+  background-color: transparent;
+}
